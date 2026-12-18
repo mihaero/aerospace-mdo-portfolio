@@ -1,0 +1,12 @@
+# Verified 2026-11-28 (Step 0 environment check)
+conda_env: openvsp
+python: <CONDA_ROOT>/envs/openvsp/python.exe
+python_version: "3.13.18"
+openvsp_version: "OpenVSP 3.56.0"
+openvsp_module: <CONDA_ROOT>/envs/openvsp/Lib/site-packages/openvsp
+vspaero: <CONDA_ROOT>/envs/openvsp/Lib/site-packages/openvsp/vspaero.exe
+vspaero_version: "VSPAERO v.7.2.2"
+vspaero_threads: 4
+work_dir: work          # VSPAERO scratch (relative to project root)
+output_dir: outputs
+airfoil_dir: data/airfoils

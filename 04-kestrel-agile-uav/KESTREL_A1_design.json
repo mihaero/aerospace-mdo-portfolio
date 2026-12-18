@@ -1,0 +1,408 @@
+{
+  "mission": {
+    "payload_mass": 0.7,
+    "avionics_mass": 0.3,
+    "stall_speed": 12.0,
+    "cruise_speed": 20.0,
+    "design_altitude": 0.0,
+    "isa_offset": 0.0,
+    "limit_load_factor": 6.0,
+    "static_thrust_to_weight": 1.2,
+    "roll_helix_target": 0.12,
+    "static_margin_target": 0.07,
+    "cn_beta_target": 0.08,
+    "cl_beta_target": -0.04
+  },
+  "configuration": {
+    "wing_aspect_ratio": 6.0,
+    "wing_taper": 0.5,
+    "wing_sweep_c4_deg": 0.0,
+    "wing_washout_deg": -2.0,
+    "wing_camber": 0.02,
+    "wing_camber_loc": 0.4,
+    "wing_tc_root": 0.15,
+    "wing_tc_tip": 0.12,
+    "wing_xc_max_thickness": 0.3,
+    "airfoil_clmax": 1.3,
+    "airfoil_lift_slope_factor": 0.92,
+    "wing_z_offset_frac": 0.0,
+    "aileron_chord_ratio": 0.25,
+    "aileron_eta_outboard": 0.95,
+    "aileron_max_deflection_deg": 20.0,
+    "ht_volume": 0.5,
+    "ht_aspect_ratio": 4.0,
+    "ht_taper": 0.6,
+    "ht_tc": 0.09,
+    "ht_eta": 0.9,
+    "ht_clmax": 0.9,
+    "elevator_chord_ratio": 0.4,
+    "elevator_max_deflection_deg": 25.0,
+    "elevator_eta_inboard": 0.1,
+    "vt_volume_min": 0.03,
+    "vt_aspect_ratio": 1.5,
+    "vt_taper": 0.55,
+    "vt_sweep_c4_deg": 20.0,
+    "vt_tc": 0.09,
+    "vt_endplate_factor": 1.55,
+    "rudder_chord_ratio": 0.4,
+    "fuselage_length_to_span": 0.78,
+    "fuselage_width": 0.11,
+    "fuselage_height": 0.12,
+    "gimbal_diameter": 0.085,
+    "prop_disk_loading": 350.0,
+    "prop_blades": 2,
+    "prop_nonideal_factor": 0.75,
+    "motor_efficiency": 0.85,
+    "esc_efficiency": 0.95,
+    "motor_specific_power": 5000.0,
+    "esc_specific_power": 20000.0,
+    "battery_mass_fraction": 0.28,
+    "battery_specific_energy": 180.0,
+    "battery_usable_fraction": 0.8,
+    "wing_areal_density": 1.3,
+    "tail_areal_density": 0.7,
+    "fuselage_areal_density": 0.9,
+    "spar_allowable_stress": 500000000.0,
+    "spar_density": 1550.0,
+    "servo_mass": 0.028,
+    "misc_mass_fraction": 0.06,
+    "x_motor_abs": 0.02,
+    "x_prop_abs": -0.03,
+    "x_esc": 0.07,
+    "x_gimbal": 0.13,
+    "x_battery": 0.27,
+    "x_avionics": 0.42,
+    "x_tail_servos": 0.55,
+    "x_misc": 0.38,
+    "laminar_fraction_lifting": 0.25,
+    "laminar_fraction_body": 0.1,
+    "surface_roughness": 6.34e-06,
+    "leakage_protuberance": 0.1
+  },
+  "atmosphere": {
+    "h": 0.0,
+    "T": 288.15,
+    "p": 101325.0,
+    "rho": 1.2249994633486807,
+    "mu": 1.789380278077583e-05,
+    "a": 340.2940650819523,
+    "nu": 1.4607192342648876e-05
+  },
+  "wing": {
+    "area": 0.2735826413676746,
+    "aspect": 6.0,
+    "taper": 0.5,
+    "sweep_c4": 0.0,
+    "symmetric": true,
+    "span": 1.2812087449771983,
+    "semi_span": 0.6406043724885991,
+    "root_chord": 0.2847130544393774,
+    "tip_chord": 0.1423565272196887,
+    "mac": 0.2214434867861824,
+    "y_mac": 0.2847130544393774,
+    "x_ac": 0.07117826360984433
+  },
+  "htail": {
+    "area": 0.04623220335465791,
+    "aspect": 4.0,
+    "taper": 0.6,
+    "sweep_c4": 0.0,
+    "symmetric": true,
+    "span": 0.4300335026700032,
+    "semi_span": 0.2150167513350016,
+    "root_chord": 0.13438546958437597,
+    "tip_chord": 0.08063128175062557,
+    "mac": 0.10974813349390704,
+    "y_mac": 0.09854934436187572,
+    "x_ac": 0.03359636739609399
+  },
+  "vtail": {
+    "area": 0.02327299214340723,
+    "aspect": 1.5,
+    "taper": 0.55,
+    "sweep_c4": 0.3490658503988659,
+    "symmetric": false,
+    "span": 0.18684080982245513,
+    "semi_span": 0.18684080982245513,
+    "root_chord": 0.16072327726662805,
+    "tip_chord": 0.08839780249664543,
+    "mac": 0.12806015962857137,
+    "y_mac": 0.08437972056497975,
+    "x_ac": 0.07089252597800938
+  },
+  "fuselage": {
+    "wetted_area": 0.2696858524247819,
+    "volume": 0.0064923847278466505,
+    "x_centroid": 0.4227874354460203,
+    "z_centroid": 0.005189853139948136,
+    "max_area": 0.010367255756846317,
+    "d_equiv": 0.11489125293076058,
+    "fineness": 8.698162789507313
+  },
+  "layout": {
+    "x_w": 0.1721709697297379,
+    "z_w": 0.0,
+    "x_h": 0.8649573514978388,
+    "z_h": 0.029061507800135028,
+    "x_v": 0.8386195438155867,
+    "z_v_root": 0.046615543200166094,
+    "x_ac_w": 0.24334923333958222,
+    "x_ac_h": 0.8985537188939328,
+    "x_ac_v": 0.9095120697935961,
+    "z_ac_v": 0.13099526376514584,
+    "l_h": 0.6552044855543505,
+    "l_v": 0.6661628364540139,
+    "l_h_cg": 0.6271696460886376,
+    "l_v_cg": 0.6381279969883009,
+    "dihedral_deg": 0.921997424838263,
+    "x_np": 0.28688511688702933
+  },
+  "mass": {
+    "mass": 2.9729453512519277,
+    "xcg": 0.27138407280529514,
+    "zcg": -0.017421219310945583,
+    "ixx": 0.052566425861460465,
+    "iyy": 0.08521956525596108,
+    "izz": 0.13258819677501082
+  },
+  "mass_items": [
+    {
+      "name": "Wing structure",
+      "mass": 0.35956011340418864,
+      "x": 0.2765657563575096,
+      "z": 0.004581966880315738
+    },
+    {
+      "name": "Horizontal tail",
+      "mass": 0.03236254234826053,
+      "x": 0.9150159389180189,
+      "z": 0.029061507800135028
+    },
+    {
+      "name": "Vertical tail",
+      "mass": 0.01629109450038506,
+      "x": 0.9287210937378817,
+      "z": 0.13099526376514584
+    },
+    {
+      "name": "Motor",
+      "mass": 0.111508675029693,
+      "x": 0.02,
+      "z": -0.0048
+    },
+    {
+      "name": "Propeller+spinner",
+      "mass": 0.0531814288732893,
+      "x": -0.03,
+      "z": -0.004799999999999999
+    },
+    {
+      "name": "ESC",
+      "mass": 0.0345228096067161,
+      "x": 0.06995399747575504,
+      "z": 0.0
+    },
+    {
+      "name": "Payload gimbal",
+      "mass": 0.7,
+      "x": 0.1299145667406879,
+      "z": -0.06
+    },
+    {
+      "name": "Battery",
+      "mass": 0.8324246990764282,
+      "x": 0.269822561692198,
+      "z": -0.018
+    },
+    {
+      "name": "Avionics",
+      "mass": 0.3,
+      "x": 0.41972398485453016,
+      "z": 0.0
+    },
+    {
+      "name": "Aileron servos",
+      "mass": 0.056,
+      "x": 0.30313897477185153,
+      "z": 0.0
+    },
+    {
+      "name": "Tail servos",
+      "mass": 0.056,
+      "x": 0.5496385515952181,
+      "z": 0.0
+    },
+    {
+      "name": "Wiring & misc",
+      "mass": 0.17837672123066317,
+      "x": 0.3797502720112416,
+      "z": 0.0
+    },
+    {
+      "name": "Fuselage shell",
+      "mass": 0.24271726718230366,
+      "x": 0.4227866974462716,
+      "z": 0.005190282109019594
+    }
+  ],
+  "aero": {
+    "alpha0_airfoil_deg": -2.0772404228671473,
+    "cm_airfoil": -0.053119512770282436,
+    "alpha0_wing_deg": -1.1883515339782584,
+    "cm_ac_wing": -0.03983963457771183,
+    "clmax_wing": 1.1700000000000002,
+    "clmax_trimmed": 1.2082329322388234,
+    "cla_w": 4.274096766740008,
+    "cla_wb": 4.188614831405207,
+    "cla_h": 3.703254990449628,
+    "cla_v": 2.761798185606083,
+    "cla_total": 4.505032673130591,
+    "deda": 0.4382038169295594,
+    "cma_fus": 0.050522196590242464,
+    "k_fus": 0.2531242807143912,
+    "mach_cruise": 0.05877269706476792,
+    "eta_sigma_v": 0.9081532795127492,
+    "s_exposed": 0.24293642760156528
+  },
+  "stability": {
+    "static_margin": 0.07000000003026247,
+    "cnb_fus": -0.02626804358017245,
+    "clb_v": -0.02471593373196702,
+    "clb_zw": -0.0,
+    "dclb_dgamma": -0.9497992814977795
+  },
+  "propulsion": {
+    "static_thrust": 34.98556146513366,
+    "diameter": 0.35675121524338355,
+    "disk_area": 0.09995874704323902,
+    "p_shaft_max": 557.543375148465,
+    "p_elec_max": 690.456192134322
+  },
+  "structure": {
+    "n_ult": 9.0,
+    "root_bending_moment": 35.66965249763353,
+    "spar_depth": 0.03630091444102062,
+    "spar_cap_area": 1.965220603772242e-06,
+    "spar_cap_mass": 0.0039026796262116676
+  },
+  "analysis": {
+    "cd0": 0.027893732947737882,
+    "drag_components": [
+      [
+        "Wing",
+        0.011453720044506963,
+        303197.8789512204,
+        1.3031925393801485
+      ],
+      [
+        "Horizontal tail",
+        0.0022678585174914657,
+        150265.88398302047,
+        1.1865350462895754
+      ],
+      [
+        "Vertical tail",
+        0.001169293421865122,
+        175338.49986307343,
+        1.1680647340826162
+      ],
+      [
+        "Fuselage",
+        0.004289118135132883,
+        1368288.7137241508,
+        1.1129189131099166
+      ],
+      [
+        "Gimbal turret",
+        0.004977948924401641,
+        null,
+        null
+      ],
+      [
+        "Antennas, pitot, cooling",
+        0.0012,
+        null,
+        null
+      ]
+    ],
+    "oswald_e": 0.8691209820019944,
+    "k_induced": 0.061040578694919495,
+    "ld_max": 12.117341951187916,
+    "cl_ld_max": 0.6759958008457135,
+    "cl_cruise": 0.4349638552262031,
+    "cl_wb_cruise": 0.42981750117060563,
+    "cl_h_cruise": 0.03383772045796429,
+    "i_w_deg": 4.691093048342811,
+    "i_h_deg": 3.099923298253167,
+    "eps_cruise_deg": 2.576395057398911,
+    "tau_e": 0.6356168280978212,
+    "tau_a": 0.5176481138875949,
+    "de_stall_deg": -3.6536206636896944,
+    "cl_h_stall": 0.2513848171810859,
+    "alpha_stall_deg": 10.124906433123552,
+    "de_corner_deg": -6.8620258861237815,
+    "cl_h_corner": 0.2513848171810859,
+    "pitch_rate_corner_dps": 95.57767048945301,
+    "cmq": -9.939146693788214,
+    "cmadot": -3.959429107491642,
+    "cma": -0.31535228725547476,
+    "cmde": -1.0139106536211229,
+    "maneuver_margin": 0.13202825035385848,
+    "elevator_per_g_deg": 3.2452113282765747,
+    "sp_cruise": [
+      10.193003363013837,
+      0.9080433450269478,
+      10.031354059295563
+    ],
+    "sp_corner": [
+      14.980594304974208,
+      0.9080433450269477,
+      10.031354059295564
+    ],
+    "froude_scale": 7.805129366470232,
+    "cap_full_scale_equiv": 1.2852258544731991,
+    "cn_beta": 0.07999999996314214,
+    "cl_beta": -0.040000000012175914,
+    "vt_volume": 0.04423073855639263,
+    "ht_volume": 0.5000000000118349,
+    "cnr": -0.11283067786785173,
+    "clr": 0.14544368280571804,
+    "spiral_E": -0.007122267503008815,
+    "dutch_roll_wn": 7.198296387849905,
+    "aileron_eta_inboard": 0.569950437336229,
+    "roll_helix": 0.11999999994118998,
+    "cl_da": 0.26076247385729023,
+    "cl_p": -0.6068218315581071,
+    "roll_cruise": [
+      214.65646609593432,
+      0.03149292671300334,
+      0.4507674892118112
+    ],
+    "roll_fast": [
+      321.9846991439015,
+      0.02099528447533556,
+      0.30051165965107207
+    ],
+    "v_stall_check": 11.99999999476131,
+    "wing_loading": 106.5660978456344,
+    "v_corner": 29.39387690056602,
+    "turn_rate_inst_dps": 113.08902481968195,
+    "turn_radius_corner": 14.892206318118385,
+    "static_thrust": 34.98556146513366,
+    "vmax": 44.18964556090941,
+    "sustained_turn_dps": 103.51156516573637,
+    "sustained_turn_v": 27.100000000000147,
+    "sustained_turn_n": 5.091629130247943,
+    "battery_energy_usable_wh": 119.86915666700568,
+    "v_best_endurance": 14.399999999999999,
+    "p_best_endurance": 61.262376094338514,
+    "endurance_min": 117.39912583451027,
+    "v_best_range": 16.299999999999997,
+    "range_km": 104.82179836037382,
+    "p_cruise": 89.60139202311939,
+    "endurance_cruise_min": 80.26827750806133,
+    "prop_eff_cruise": 0.7307830386661013,
+    "climb_rate_max": 10.57548521979175,
+    "re_wing_cruise": 303197.8789512204
+  }
+}

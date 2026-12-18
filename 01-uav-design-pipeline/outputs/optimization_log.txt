@@ -1,0 +1,30 @@
+[15:08:56] === OUTER ITERATION 0  S=0.8600 AR=9.120 b=2.801 x_wing=0.4300 E=1300 Wh
+[15:10:56]   [it0 rig 0] i_w=-3.00 i_t=-2.00  alpha_cr=2.78 deg  delta_e=-3.87 deg  x_np=0.6137  x_cg=0.5186  m=11.269 kg
+[15:12:56]   [it0 rig 1] i_w=-2.97 i_t=-4.13  alpha_cr=3.09 deg  delta_e=-0.73 deg  x_np=0.6118  x_cg=0.5186  m=11.269 kg
+[15:14:56]   [it0 rig 2] i_w=-2.58 i_t=-4.53  alpha_cr=2.83 deg  delta_e=+0.44 deg  x_np=0.6118  x_cg=0.5186  m=11.269 kg
+[15:15:27]   hifi: CLa=5.591 e=0.975 CD0=0.0224 CLmax_trim=1.414 (used 1.414) x_np=0.6118 spar 30x1.5/16x0.8 motor=T-Motor AT4130-KV300 class prop=(18, 14)
+[15:15:37]   lofi optimum: S=1.0941 AR=7.166 x_wing=0.2915 E=1657 Wh  m=12.780 kg Vs=12.95 ROC=3.55 SoC_land=0.366 endurance=240.2 min  feasible=True
+[15:15:37] === OUTER ITERATION 1  S=1.0941 AR=7.166 b=2.800 x_wing=0.2915 E=1657 Wh
+[15:17:44]   [it1 rig 0] i_w=-2.58 i_t=-4.53  alpha_cr=2.77 deg  delta_e=+2.81 deg  x_np=0.5007  x_cg=0.4527  m=13.055 kg
+[15:19:48]   [it1 rig 1] i_w=-2.55 i_t=-2.99  alpha_cr=2.46 deg  delta_e=+0.53 deg  x_np=0.5023  x_cg=0.4543  m=13.055 kg
+[15:21:53]   [it1 rig 2] i_w=-2.88 i_t=-2.69  alpha_cr=2.69 deg  delta_e=-0.12 deg  x_np=0.5053  x_cg=0.4573  m=13.055 kg
+[15:21:56]   hifi: CLa=5.328 e=0.978 CD0=0.0203 CLmax_trim=1.481 (used 1.450) x_np=0.5053 spar 30x1.5/16x1.0 motor=T-Motor AT4130-KV450 class prop=(18, 14)
+[15:22:02]   lofi optimum: S=1.2676 AR=6.185 x_wing=0.2891 E=2200 Wh  m=15.182 kg Vs=12.95 ROC=3.89 SoC_land=0.422 endurance=262.7 min  feasible=True
+[15:22:02] === OUTER ITERATION 2  S=1.2676 AR=6.185 b=2.800 x_wing=0.2891 E=2200 Wh
+[15:24:15]   [it2 rig 0] i_w=-2.88 i_t=-2.69  alpha_cr=3.12 deg  delta_e=-2.01 deg  x_np=0.5124  x_cg=0.4568  m=15.444 kg
+[15:26:23]   [it2 rig 1] i_w=-2.46 i_t=-3.80  alpha_cr=3.00 deg  delta_e=+0.18 deg  x_np=0.5117  x_cg=0.4561  m=15.444 kg
+[15:28:29]   [it2 rig 2] i_w=-2.17 i_t=-3.70  alpha_cr=2.75 deg  delta_e=+0.48 deg  x_np=0.5119  x_cg=0.4563  m=15.444 kg
+[15:28:31]   hifi: CLa=5.067 e=0.981 CD0=0.0193 CLmax_trim=1.440 (used 1.440) x_np=0.5119 spar 28x1.5/18x1.0 motor=T-Motor AT4130-KV450 class prop=(18, 14)
+[15:28:37]   lofi optimum: S=1.2785 AR=6.132 x_wing=0.3207 E=2200 Wh  m=15.206 kg Vs=12.95 ROC=3.88 SoC_land=0.423 endurance=262.9 min  feasible=True
+[15:28:37] === OUTER ITERATION 3  S=1.2785 AR=6.132 b=2.800 x_wing=0.3207 E=2200 Wh
+[15:30:50]   [it3 rig 0] i_w=-2.17 i_t=-3.70  alpha_cr=2.73 deg  delta_e=+0.36 deg  x_np=0.5437  x_cg=0.4876  m=15.467 kg
+[15:30:53]   hifi: CLa=5.051 e=0.981 CD0=0.0192 CLmax_trim=1.436 (used 1.436) x_np=0.5437 spar 28x1.5/18x1.0 motor=T-Motor AT4130-KV450 class prop=(18, 14)
+[15:30:58]   lofi optimum: S=1.2821 AR=6.115 x_wing=0.3222 E=2200 Wh  m=15.212 kg Vs=12.95 ROC=3.88 SoC_land=0.422 endurance=262.5 min  feasible=True
+[15:30:58]   converged (max scaled change 0.0036)
+[15:30:58]   battery 6S20P: feasible=True endurance=259.5 g_min=+0.0000
+[15:30:58]   battery 6S21P: feasible=False endurance=267.4 g_min=-0.1109
+[15:30:58] === FINAL VERIFICATION  S=1.2821 AR=6.115 b=2.800 x_wing=0.3232 E=2160 Wh
+[15:33:01]   [final rig 0] i_w=-2.17 i_t=-3.70  alpha_cr=2.56 deg  delta_e=+0.41 deg  x_np=0.5460  x_cg=0.4898  m=15.058 kg
+[15:35:06]   [final rig 1] i_w=-2.39 i_t=-3.48  alpha_cr=2.69 deg  delta_e=-0.22 deg  x_np=0.5463  x_cg=0.4901  m=15.058 kg
+[15:41:39]   spar changed in final sizing -> mass ledger refreshed
+[15:41:44] === DONE in 32.8 min

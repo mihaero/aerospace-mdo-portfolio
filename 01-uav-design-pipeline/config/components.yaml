@@ -1,0 +1,50 @@
+# Component catalogue (INPUT). Masses of COTS items are vendor-published class values;
+# structural items are areal/volumetric densities applied to the as-built OpenVSP geometry.
+# The computed per-item ledger (mass, x, y, z, lx, ly, lz) is written to config/mass_ledger.yaml.
+structure:
+  pod_shell_areal_kgm2: 0.62        # Kevlar 2x170 g/m2 + carbon UD belly strips + epoxy, Rohacell 2 mm core in bay
+  pod_bulkheads_kg: 0.135           # 5 frames: 3 mm aero-ply / 1.5 mm carbon sandwich (see cad_internals)
+  belly_skid_kg: 0.110              # Kevlar/carbon skid, 6 g impact rated
+  hatch_and_fasteners_kg: 0.060
+  wing_skin_areal_kgm2: 0.36        # 2x93 g/m2 carbon twill + 2 mm Herex core + resin, per wetted m2
+  rib_ply_t_m: 0.002                # 2 mm aero-ply ribs
+  rib_density: 560.0
+  rib_lightening_frac: 0.40
+  rib_spacing_m: 0.150
+  rear_spar_kg_per_m: 0.030         # 10x8 mm pultruded carbon tube
+  joiner_sleeve_kg: 0.055           # each, at y = +/-0.50 m
+  hinges_horns_kg: 0.050
+  boom_tube_kg_per_m: 0.085         # 25 x 23 mm roll-wrapped carbon (stiffness sized)
+  boom_fittings_kg: 0.040           # each (wing clamp + tail clamp)
+  tail_areal_kgm2: 0.85             # foam-core / glass tail surfaces incl. spar, per planform m2
+  spar_density: 1550.0              # T700/epoxy tube
+propulsion:
+  esc_kg: 0.085                     # 80 A, 6S-8S
+  prop_kg: 0.048                    # 2-blade folding carbon
+  hub_spinner_kg: 0.035
+  power_wiring_kg: 0.110            # 10 AWG, XT90-S anti-spark, distribution
+avionics:
+  cube_orange_plus_kg: 0.075        # with ADS-B carrier
+  here4_gps_kg: 0.095
+  gps_mast_kg: 0.025
+  airspeed_pitot_kg: 0.025
+  telemetry_900mhz_kg: 0.035        # RFD900x + 2 antennas
+  video_datalink_kg: 0.090          # 2.4 GHz HD video/data air unit
+  servo_kg: 0.028                   # each, digital metal-gear (x6)
+  n_servos: 6
+  power_module_bec_kg: 0.035
+  signal_harness_kg: 0.090
+battery:
+  cell: Samsung INR21700-50S
+  cell_capacity_Ah: 5.0
+  cell_nominal_V: 3.6
+  cell_mass_kg: 0.0725
+  cell_R_ohm: 0.016
+  cell_diameter_m: 0.0217
+  cell_length_m: 0.0708
+  cell_max_cont_A: 25.0
+  pack_energy_density_Whkg: 260.0   # mission-spec pack-level value (see dossier note)
+  n_series: 6
+  cell_pitch_m: 0.0222
+  max_cells_wide: 7
+  max_cells_high: 6                 # 6 x 22.2 + 10 = 143 mm <= 164 mm internal bay height

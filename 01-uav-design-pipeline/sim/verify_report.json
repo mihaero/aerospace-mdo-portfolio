@@ -1,0 +1,166 @@
+{
+  "trim": {
+    "cruise 22 m/s": {
+      "alpha": 2.294211726005515,
+      "elevator_deg": 0.0006493992137050946,
+      "throttle": 0.23747474122010034,
+      "rpm": 4647.159248228062,
+      "thrust_N": 10.736116055125686,
+      "battery_W": 416.5145453597653,
+      "aileron_trim_deg": 0.1712518518396973,
+      "CL_required": 0.49262280529956864,
+      "alpha_pipeline": 2.347786127053564,
+      "hdot_std": 0.0010741774323537157
+    },
+    "loiter 16 m/s": {
+      "alpha": 7.496041255154954,
+      "elevator_deg": -3.1505317314412458,
+      "throttle": 0.18382773310817258,
+      "rpm": 4048.5182469023516,
+      "thrust_N": 10.788923057212388,
+      "battery_W": 335.75710827386695,
+      "aileron_trim_deg": 0.302290690073185,
+      "CL_required": 0.9313649912694971,
+      "alpha_pipeline": 7.325839735412895,
+      "hdot_std": 0.009285945304794086
+    }
+  },
+  "test_flight": {
+    "q_fwd_dps": -21.52327355681363,
+    "q_back_dps": 29.966265087875968,
+    "p_right_dps": 42.5908398064755,
+    "p_left_dps": -41.65321771778074,
+    "r_right_dps": 33.23458399936105,
+    "beta_right_deg": -9.745591515398111,
+    "phi_max_deg": 55.604816735955055,
+    "V_min": 18.290470580184916,
+    "V_max": 29.703540235668484,
+    "soc_end": 99.67883060150923
+  },
+  "launch": {
+    "v_exit": 18.243171689520413,
+    "t_exit": 0.4000000000000199,
+    "t_liftoff": 0.6000000000000298,
+    "agl_gain_25s": 75.7823869493158,
+    "roc_15_25": 3.5457994325876507,
+    "V_climb": 26.471808707641625,
+    "catapult_N": 696.8581452
+  },
+  "checks": [
+    {
+      "name": "XML well-formed",
+      "passed": true,
+      "detail": "6 files"
+    },
+    {
+      "name": "3D model objects",
+      "passed": true,
+      "detail": "18 objects, 12124 triangles; animated: ['Aileron_L', 'Aileron_R', 'Elevator', 'Flap_L_in', 'Flap_L_out', 'Flap_R_in', 'Flap_R_out', 'LaunchCradle', 'Prop', 'PropDisc', 'Rudder_L', 'Rudder_R']"
+    },
+    {
+      "name": "3D model scale (m)",
+      "passed": true,
+      "detail": "span 2.799 m, length 1.702 m, nose at x = 0.000"
+    },
+    {
+      "name": "-set.xml links JSBSim FDM",
+      "passed": true,
+      "detail": "flight-model=jsb, aero=TacticalTwinBoom"
+    },
+    {
+      "name": "trim cruise 22 m/s: alpha matches VSPAERO",
+      "passed": true,
+      "detail": "2.29 vs 2.35 deg"
+    },
+    {
+      "name": "trim cruise 22 m/s: elevator within +-8 deg gate",
+      "passed": true,
+      "detail": "+0.00 deg"
+    },
+    {
+      "name": "trim cruise 22 m/s: throttle margin",
+      "passed": true,
+      "detail": "24 %"
+    },
+    {
+      "name": "cruise battery power vs propulsion model",
+      "passed": true,
+      "detail": "417 W (pipeline 411 W @ 3,000 m)"
+    },
+    {
+      "name": "trim loiter 16 m/s: alpha matches VSPAERO",
+      "passed": true,
+      "detail": "7.50 vs 7.33 deg"
+    },
+    {
+      "name": "trim loiter 16 m/s: elevator within +-8 deg gate",
+      "passed": true,
+      "detail": "-3.15 deg"
+    },
+    {
+      "name": "trim loiter 16 m/s: throttle margin",
+      "passed": true,
+      "detail": "18 %"
+    },
+    {
+      "name": "frozen-control trim holds (10 s hands off)",
+      "passed": true,
+      "detail": "dh -0.8 m, V 21.98 m/s, phi -1.5 deg, theta +2.9 deg"
+    },
+    {
+      "name": "no NaN / no crash over 60 s",
+      "passed": true,
+      "detail": "min AGL 2364 m, alt band 2364-2403 m MSL"
+    },
+    {
+      "name": "pitch: stick forward -> nose down, back -> nose up",
+      "passed": true,
+      "detail": "q -21.5 / +30.0 deg/s"
+    },
+    {
+      "name": "roll: stick right -> roll right",
+      "passed": true,
+      "detail": "p +43 / -42 deg/s for 30 % stick (4.5 deg aileron)"
+    },
+    {
+      "name": "yaw: right pedal -> nose right",
+      "passed": true,
+      "detail": "r +33.2 deg/s, beta -9.7 deg for 40 % pedal (10 deg rudder)"
+    },
+    {
+      "name": "short period well damped",
+      "passed": true,
+      "detail": "|alpha - trim| <= 0.45 deg 2-5 s after the doublet"
+    },
+    {
+      "name": "Dutch roll damped",
+      "passed": true,
+      "detail": "|beta| 8.12 -> 0.32 deg (6 s later)"
+    },
+    {
+      "name": "bounded hands-off motion (spiral / phugoid)",
+      "passed": true,
+      "detail": "|phi|max 56 deg, V 18.3-29.7 m/s"
+    },
+    {
+      "name": "spawn on cradle: settles without bounce/crash",
+      "passed": true,
+      "detail": "theta 9.8 deg, phi -0.00 deg, |hdot| 0.000 m/s, AGL(CG) 0.376 m"
+    },
+    {
+      "name": "rail exit speed (spec 18 m/s)",
+      "passed": true,
+      "detail": "18.2 m/s at t = 0.40 s (catapult 697 N + full throttle)"
+    },
+    {
+      "name": "clean climb-out, no sink back to ground",
+      "passed": true,
+      "detail": "min AGL after rail 0.49 m, +76 m at 25 s, ROC(15-25 s) 3.55 m/s"
+    },
+    {
+      "name": "climb speed safely above stall",
+      "passed": true,
+      "detail": "V 21.5-26.8 m/s"
+    }
+  ]
+}

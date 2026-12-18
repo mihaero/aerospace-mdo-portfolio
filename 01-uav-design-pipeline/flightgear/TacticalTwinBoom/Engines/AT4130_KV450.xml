@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!-- T-Motor AT4130-KV450 class outrunner (catalogue-class: Kv 450, Rm 32 mOhm, 408 g).
+     Shaft-power limit 1250 W = max-climb operating point of the pipeline (1561 W battery, eta_m 0.874, ESC 0.95). -->
+<electric_engine name="AT4130_KV450">
+  <power unit="WATTS"> 1250.0 </power>
+</electric_engine>

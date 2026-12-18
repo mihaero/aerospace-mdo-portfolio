@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+*.pkl
+.openmdao_out
+~$*
+*.bak
+*.dwl
+*.dwl2

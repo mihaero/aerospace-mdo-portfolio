@@ -1,0 +1,14 @@
+
+void main()
+{
+    Print("--- OpenVSP Internal Script Started ---");
+    VSPRenew();
+    
+    // Add a simple geometry component using C++ style comment syntax
+    AddGeom( "WING" );
+    
+    // Fix: Added the integer '0' as the second parameter required by your OpenVSP version
+    WriteVSPFile( "test_output.vsp3", 0 ); 
+    
+    Print("--- OpenVSP Internal Script Finished ---");
+}

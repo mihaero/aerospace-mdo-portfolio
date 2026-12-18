@@ -1,0 +1,7 @@
+# OpenVSP 3.56 Python API and VSPAERO must be installed separately (see README)
+numpy
+scipy
+matplotlib
+pyyaml
+trimesh
+cadquery

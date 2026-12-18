@@ -1,0 +1,2 @@
+version,device name,recording epoch time,recording time,recording timezone,platform,appVersion,device id,sensors,sampleRateMs,standardisation,platform version
+3,SM-G970U1,1794032184044,2026-11-07_06-16-24,America/Bahia,android,1.68.1,bb5356d4-5746-416b-9df0-946aec80b5b3,Accelerometer|Annotation|TotalAcceleration|AccelerometerUncalibrated,10||10|10,false,31

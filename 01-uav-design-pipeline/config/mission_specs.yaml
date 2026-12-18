@@ -1,0 +1,92 @@
+# ---------------------------------------------------------------------------
+# HARD MISSION & ENVIRONMENTAL REQUIREMENTS — Twin-Boom Pusher Tactical ISR UAV
+# Every downstream module reads this file; nothing is hard-coded elsewhere.
+# ---------------------------------------------------------------------------
+atmosphere:
+  launch:            # 2,400 m MSL — worst-case climb / stall / launch
+    alt_m: 2400.0
+    rho: 0.966
+    T_K: 272.6
+    mu: 1.71e-5
+  cruise:            # 3,000 m MSL — nominal cruise (ISA, computed check in src/common.py)
+    alt_m: 3000.0
+    rho: 0.909
+    T_K: 268.7
+    mu: 1.694e-5
+  ceiling:
+    alt_m: 4000.0
+    rho: 0.819
+    T_K: 262.2
+    mu: 1.661e-5
+  g: 9.80665
+
+payload:
+  mass_kg: 2.20
+  power_W: 45.0
+  items:
+    eo_ir_gimbal_kg: 1.60      # 3-axis stabilized, nose dome
+    jetson_lidar_kg: 0.60      # Jetson Orin NX + nadir LiDAR/mapping sensor
+
+speeds:
+  V_cruise: 22.0       # m/s TAS @ 3000 m
+  V_dash: 32.0         # m/s TAS @ 3000 m
+  V_stall_max: 13.0    # m/s TAS @ 2400 m
+  CLmax_clean_cap: 1.45
+  CLmax_flap_cap: 1.85
+
+mission:
+  climb_from_m: 2400.0
+  climb_to_m: 3000.0
+  ROC_min: 3.5             # m/s
+  cruise_min: 165.0
+  headwind: 8.0            # m/s steady
+  loiter_min: 15.0
+  loiter_speed_factor: 0.76   # x V_bestglide (V_bg)
+  total_min: 180.0
+  reserve_soc: 0.20
+  cell_cutoff_V: 3.0
+  dt_s: 10.0
+  avionics_power_W: 14.0   # autopilot + GPS + telemetry + video link + servo hold (ledger-derived)
+
+geometry:
+  span_max: 2.80
+  center_panel: 1.00
+  outer_panel: 0.90
+  y_break: 0.50
+  y_tip: 1.40
+  taper_outer: [0.55, 0.65]
+  washout_deg: -2.5
+  dihedral_outer_deg: 2.5
+  flap_eta: [0.15, 0.45]       # fraction of b (full span) per spec -> converted to semispan stations
+  aileron_eta: [0.50, 0.92]
+  cs_chord_frac: 0.25
+  boom_y: 0.50
+  VH_range: [0.50, 0.65]
+  VV_range: [0.035, 0.050]
+  prop_tip_clearance_min: 0.035
+  bay_min_internal: [0.180, 0.160]   # width x height (m)
+
+launch_recovery:
+  launch_accel_g: 4.0
+  rail_exit_speed: 18.0
+  rail_length: 3.5
+  landing_impact_g: 6.0
+
+structures:
+  n_max: 3.8
+  n_min: -1.5
+  ultimate_factor: 1.5
+  gust_Ude: 15.0                # m/s sharp-edged at V_C
+  gust_Ude_dash: 7.5            # m/s at V_D (FAR 23.333 half-value convention)
+  spar_sigma_ult: 1.2e+9
+  spar_knockdown: 0.65
+  MoS_min: 0.25
+
+gates:
+  alpha_cruise_deg: [1.5, 4.0]
+  delta_e_max_deg: 8.0
+  SM_range: [0.11, 0.13]
+  SM_target: 0.12
+  Cma_max: -0.5
+  Cnb_min: 0.06
+  Clb_max: -0.05
