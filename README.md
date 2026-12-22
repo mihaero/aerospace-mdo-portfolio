@@ -1,6 +1,6 @@
 # Miheret Zelalem: Aerospace Design & MDO Portfolio
 
-**4th-Year Mechanical Engineering Student (Expected Graduation: 2027)**<br>
+**4th-Year Mechanical Engineering Student (Expected Graduation: 2028)**<br>
 College of Technology and Built Environment (CTBE), Addis Ababa University
 
 I work on **multidisciplinary design optimization (MDO) of aircraft**: putting aerodynamics, structures, weights and propulsion in one model and letting an optimizer find the best design. The same way of thinking applies outside aircraft too, so I am also interested in coupled multiphysics modeling, numerical optimization, and thermal-fluid and mechanical systems. This repository has the projects I built while learning that workflow in Python, together with my machine design and CAD work.
