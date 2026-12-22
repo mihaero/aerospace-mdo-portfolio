@@ -1,4 +1,4 @@
-# 06 · X-01 "Project Hyperion": Mach 1.5 Experimental Aircraft Concept (Siemens NX)
+# 05 · X-01 "Project Hyperion": Mach 1.5 Experimental Aircraft Concept (Siemens NX)
 
 A self-directed project to learn conceptual aircraft sizing and surface modeling together. The target was a single-seat experimental jet built purely for agility at speeds up to **Mach 1.5**.
 

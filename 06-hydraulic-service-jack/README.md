@@ -1,4 +1,4 @@
-# 05 · Hydraulic Service Jack (20.5 kN, 100–480 mm): Machine Design + CAD Automation
+# 06 · Hydraulic Service Jack (20.5 kN, 100–480 mm): Machine Design + CAD Automation
 
 Machine Design Project II at AAiT: the full design of a hydraulic floor jack, plus Python scripts that turn the design into SolidWorks models and engineering drawings automatically.
 
