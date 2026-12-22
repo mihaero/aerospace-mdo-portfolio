@@ -36,6 +36,7 @@ To learn how MDO really works, I wrote my OpenMDAO models by hand, including the
 |---|---|---|---|
 | 06 | [**Hydraulic service jack**](06-hydraulic-service-jack/) | Full machine design (20.5 kN, 100 to 480 mm lift) with SolidWorks models and drawings generated from Python. Two-person team project. | Python, SciPy, SolidWorks API, ezdxf |
 | 07 | [**Whitworth quick-return mechanism**](07-whitworth-quick-return/) | Kinematic model and interactive Python simulator. Three-person team project. | Python, NumPy, Matplotlib |
+| 08 | [**Ansys shaft analysis**](08-ansys-shaft-analysis/) | Static stress analysis of a stepped shaft. Bearing reactions and smooth-section stresses match beam theory. | Ansys Mechanical, Python |
 
 <p align="center">
   <img src="06-hydraulic-service-jack/drawings_final/JACK-00_assembly.png" width="720" alt="General assembly drawing of the hydraulic service jack, with side view, plan view and parts list">
@@ -50,7 +51,7 @@ To learn how MDO really works, I wrote my OpenMDAO models by hand, including the
 
 - **Design and analysis:** conceptual aircraft sizing, drag build-up, stability margins, V-n diagrams, spar sizing, machine element design (pins, cylinders, linkages)
 - **Optimization:** OpenMDAO, SciPy (SLSQP), variable-fidelity loops
-- **Simulation:** OpenVSP / VSPAERO, FlightGear (JSBSim)
+- **Simulation:** OpenVSP / VSPAERO, Ansys Mechanical, FlightGear (JSBSim)
 - **CAD:** Siemens NX, SolidWorks (including API automation), AutoCAD
 - **Programming:** Python (NumPy, SciPy, Matplotlib, OpenMDAO)
 
